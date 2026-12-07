@@ -85,8 +85,8 @@ p {
     transition: border-width 1s, border-radius 1s;
         }
       }
-  .link_box:hover{
-    border-width: 4px;
+  .link_box:hover {
+    border-width: 5px;
     border-radius: 5px
   }
 
