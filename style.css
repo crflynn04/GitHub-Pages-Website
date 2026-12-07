@@ -69,6 +69,7 @@ p {
     box-sizing: border-box;
     border-radius: 3px;
     font-style: black;
+    transition: border-radius 2s;
         }
       }
 
@@ -97,6 +98,7 @@ p {
     border-style: solid; 
     box-sizing: border-box;
     border-radius: 3px;
+    transition: border-radius 2s;
         }
       }
 
@@ -107,7 +109,8 @@ p {
     background-color: rgb(147, 1, 147);
     border-color: black;
     border-width: 2px;
-    border-style: solid; 
+    border-style: solid;
+    transition: border-radius 2s;
         }
       }
 
