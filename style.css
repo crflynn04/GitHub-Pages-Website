@@ -81,11 +81,11 @@ p {
     border-width: 2px;
     border-style: solid; 
     font-style: black;
-    transition: background-color 2s;
+    transition: border-radius 2s;
         }
       }
-  .link_box:{
-    background-color: light purple;
+  .link_box:hover{
+    border-radius: 5px;
   }
 
 @media(max-width: 400px){
@@ -96,7 +96,7 @@ p {
     border-width: 1px;
     border-style: solid; 
     box-sizing: border-box;
-    border-radius: 5px;
+    border-radius: 3px;
         }
       }
 
@@ -106,7 +106,7 @@ p {
     border-radius: 2px;
     background-color: rgb(147, 1, 147);
     border-color: black;
-    border-width: 4px;
+    border-width: 2px;
     border-style: solid; 
         }
       }
