@@ -69,7 +69,7 @@ p {
     box-sizing: border-box;
     border-radius: 3px;
     font-style: black;
-    transition: border-width 1s, border-radius 1s;
+    transition: backgroud-color 1s;
         }
       }
 
@@ -82,12 +82,11 @@ p {
     border-width: 2px;
     border-style: solid; 
     font-style: black;
-    transition: border-width 1s, border-radius 1s;
+    transition: backgroud-color 1s;
         }
       }
   .link_box:hover {
-    border-width: 5px;
-    border-radius: 5px
+    background-color: rgb(219, 123, 219);
   }
 
 @media(max-width: 400px){
