@@ -69,8 +69,7 @@ p {
     box-sizing: border-box;
     border-radius: 3px;
     font-style: black;
-    transition-duration: 1s;
-    transition-property: border-radius;
+    transition: border-width 1s, border-radius 1s;
         }
       }
 
@@ -88,7 +87,8 @@ p {
         }
       }
   .link_box:hover{
-    radius: 5px;
+    border-width: 4px;
+    border-radius: 5px
   }
 
 @media(max-width: 400px){
