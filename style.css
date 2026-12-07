@@ -69,7 +69,8 @@ p {
     box-sizing: border-box;
     border-radius: 3px;
     font-style: black;
-    transition: border-radius 2s;
+    transition-duration: 1s;
+    transition-property: border-radius;
         }
       }
 
@@ -82,11 +83,12 @@ p {
     border-width: 2px;
     border-style: solid; 
     font-style: black;
-    transition: border-radius 2s;
+    transition-duration: 1s;
+    transition-property: border-radius;
         }
       }
   .link_box:hover{
-    border-radius: 5px;
+    radius: 5px;
   }
 
 @media(max-width: 400px){
@@ -98,7 +100,7 @@ p {
     border-style: solid; 
     box-sizing: border-box;
     border-radius: 3px;
-    transition: border-radius 2s;
+    transition-duration: border-radius 2s;
         }
       }
 
@@ -110,7 +112,7 @@ p {
     border-color: black;
     border-width: 2px;
     border-style: solid;
-    transition: border-radius 2s;
+    transition-duration: border-radius 2s;
         }
       }
 
