@@ -82,8 +82,7 @@ p {
     border-width: 2px;
     border-style: solid; 
     font-style: black;
-    transition-duration: 1s;
-    transition-property: border-radius;
+    transition: border-width 1s, border-radius 1s;
         }
       }
   .link_box:hover{
@@ -100,7 +99,7 @@ p {
     border-style: solid; 
     box-sizing: border-box;
     border-radius: 3px;
-    transition-duration: border-radius 2s;
+    
         }
       }
 
@@ -112,7 +111,7 @@ p {
     border-color: black;
     border-width: 2px;
     border-style: solid;
-    transition-duration: border-radius 2s;
+    
         }
       }
 
