@@ -62,7 +62,7 @@ p {
 @media(max-width: 400px){
   .link_box {
     padding: 10px;
-    background-color: rgb(219, 123, 219);
+    background-color: rgb(147, 1, 147);
     border-color: black;
     border-width: 1px;
     border-style: solid; 
@@ -76,13 +76,17 @@ p {
   .link_box {
     box-sizing: border-box;
     border-radius: 2px;
-    background-color: rgb(219, 123, 219);
+    background-color: rgb(147, 1, 147);
     border-color: black;
     border-width: 2px;
     border-style: solid; 
     font-style: black;
+    transition: background-color 2s;
         }
       }
+  .link_box:{
+    background-color: light purple;
+  }
 
 @media(max-width: 400px){
   .selected_link_box {
