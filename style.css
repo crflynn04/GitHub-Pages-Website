@@ -1,0 +1,135 @@
+
+h2 {
+  text-align: center;
+  font-size: 30px;
+}
+table {
+  margin-left: auto;
+  margin-right: auto;
+
+}
+h3 {
+  font-size: 15px;
+}
+h4 {
+  font-size: 20px;
+}
+p {
+  font-size: 14px;
+}
+
+.box {
+  padding: 10px;
+  background-color: rgb(147, 1, 147);
+  border-color: black;
+  border-width: 2px;
+  border-style: solid; 
+}
+
+.bold {
+  font-weight: 800;
+}
+.not-bold {
+  font-weight: 400;
+}
+
+@media(min-width: 400px){
+  .title_box {
+    font-size: 48px;
+    padding: 10px;
+    background-color: rgb(147, 1, 147);
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    text-align: center;
+    box-sizing: border-box;
+    border-radius: 5px;
+        }
+      }
+@media(max-width: 400px){
+  .title_box {
+    font-size: 24px;
+    background-color: rgb(147, 1, 147);
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    text-align: center;
+    box-sizing: border-box;
+    border-radius: 5px;
+        }
+      }
+
+@media(max-width: 400px){
+  .link_box {
+    padding: 10px;
+    background-color: rgb(219, 123, 219);
+    border-color: black;
+    border-width: 1px;
+    border-style: solid; 
+    box-sizing: border-box;
+    border-radius: 3px;
+    font-style: black;
+        }
+      }
+
+@media(min-width: 400px){
+  .link_box {
+    box-sizing: border-box;
+    border-radius: 2px;
+    background-color: rgb(219, 123, 219);
+    border-color: black;
+    border-width: 2px;
+    border-style: solid; 
+    font-style: black;
+        }
+      }
+
+@media(max-width: 400px){
+  .selected_link_box {
+    padding: 10px;
+    background-color: rgb(147, 1, 147);
+    border-color: black;
+    border-width: 1px;
+    border-style: solid; 
+    box-sizing: border-box;
+    border-radius: 5px;
+        }
+      }
+
+@media(min-width: 400px){
+  .selected_link_box {
+    box-sizing: border-box;
+    border-radius: 2px;
+    background-color: rgb(147, 1, 147);
+    border-color: black;
+    border-width: 4px;
+    border-style: solid; 
+        }
+      }
+
+ footer {
+  font-size: 12px;
+    padding: 3px;
+    box-sizing: border-box;
+    border-radius: 2px;
+    background-color: rgb(147, 1, 147);
+    border-color: black;
+    border-width:1px;
+    border-style: solid;
+    
+ }
+
+ .center{
+  display:block;
+  margin-left:auto;
+  margin-right: auto;
+ }
+
+ img {
+  border-color: black;
+  border-radius: 5px;
+  border-width: 1px;
+  border-style: solid;
+ }
+
+    

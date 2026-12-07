@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang = "en">
+  <head>
+    <title> Connor's Website Home</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+  <style>
+    input:checked + label{
+      color: purple;
+    }
+  </style>
+  </head>
+  <body>
+    <h1 class= "title_box">Connor Flynn</h1>
+    <h2>Welcome</h2>
+    <table>
+      <tr>
+        <td class="link_box"><a href="Home.html">Home</a></td>
+        <td class="link_box"><a href="Work.html">Work</a></td>
+        <td class="selected_link_box">Hobbies</td>
+      </tr>
+    </table>
+    <h3 class="box">What I do for fun</h3>
+
+  <ul>
+    <li class="bold">I like to play the drums
+      <ul class="not-bold">
+        <li>I play a lot of rock and metal music</li>
+        <li>My favorite song to play is Territory By Sepultura because the intro is really cool</li>
+        <li>My roommates and neighbors do not like this hobby very much. It is really loud</li>
+      </ul>
+    </li>
+
+    <li class="bold">I play a lot of video games 
+      <ul class="not-bold">
+        <li>My top 5 games in no particular order are:
+          <ul>
+            <li>Doom Eternal</li> 
+            <li>Dead Space</li> 
+            <li>Resident Evil Village</li> 
+            <li>Just Cause 3</li>
+            <li>Factorio</li>
+          </ul> 
+        </li>
+
+    <li>Right now I am playing a lot of Rainbow 6 Siege and Helldivers 2
+      </ul>
+      <li class="bold">I box for fun
+        <ul class="not-bold">
+          <li>Its great exercise</li>
+          <li>I go to a gym here in Manhattan and it's a blast</li>
+        </ul>
+      </li>
+  </ul>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function(){
+      var my_footer = document.querySelector("footer")
+      my_footer.style.color = "white";
+
+    })
+  </script>
+<footer>
+        Phone Number: 913-263-5966 Email: cflynnkc@gmail.com
+      </footer>
+    
+    <input type = "checkbox" name = "Purple" id = "purple" >
+    <label for="purple">Make this Purple</label>
+    <!--I got this from the link on page 9 of the HTML Forms Lab -->
+  </body>
+</html>
