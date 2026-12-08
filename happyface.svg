@@ -4,5 +4,5 @@
   <ellipse cx="60" cy="60" rx ="5" ry ="10" fill="black"/>
   <ellipse cx="90" cy="60" rx ="5" ry ="10" fill="black"/>
   <ellipse cx="75" cy="100" rx ="20" ry ="10" fill="black"/>
-  <ellipse cx="75" cy="90" rx ="20" ry ="10" fill="yellow"/>
+  <ellipse cx="75" cy="96" rx ="20" ry ="10" fill="yellow"/>
 </svg>
