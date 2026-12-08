@@ -2,4 +2,5 @@
 
   <circle cx="75" cy="75" r="50" fill="yellow"/>
   <ellipse cx="50" cy="60" rx ="5" ry ="10" fill="black"/>
+  <ellipse cx="100" cy="60" rx ="5" ry ="10" fill="black"/>
 </svg>
