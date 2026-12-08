@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150">
 
   <circle cx="75" cy="75" r="50" fill="yellow"/>
-  <ellipse cx="50" cy="40" rx ="5" ry ="10" fill="black"/>
+  <ellipse cx="50" cy="30" rx ="5" ry ="10" fill="black"/>
 </svg>
